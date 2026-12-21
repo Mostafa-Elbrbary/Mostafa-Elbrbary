@@ -11,3 +11,17 @@ and Machine Learning.
 Git & GitHub, and Web Development.
 
 📍 Tanta, Egypt
+
+## 🛠️ My Skills
+
+- Python
+- C++
+- JavaScript
+- React
+- HTML & CSS
+- Git & GitHub
+
+## 🎯 My Goals
+
+- Become a Professional Software Engineer.
+- Specialize in Artificial Intelligence & Machine Learning.
